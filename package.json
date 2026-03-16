@@ -1,0 +1,12 @@
+{
+  "name": "mongodb-benchmark",
+  "version": "1.0.0",
+  "description": "MongoDB benchmark - pretraga po osobini dokumenta sa 1M+ zapisa",
+  "scripts": {
+    "seed": "node seed_data.js",
+    "benchmark": "node benchmark.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}
